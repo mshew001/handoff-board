@@ -4,7 +4,7 @@
 
 Built by **Minda Shewangizaw** for the AWS Builder Center *Amplify Your Ideas* hackathon, category `#workplace-efficiency`. MIT licensed, original work.
 
-**Live production app:** [https://handoff-board.amplify.app](https://handoff-board.amplify.app) *(no login needed — explores the live 48-node / 384-GPU PostgreSQL backend in `us-east-2`)*
+**Live production app:** [https://handoff-board.amplify.app](https://handoff-board.amplify.app) · [Demo Video](https://youtu.be/CxP_yxdqVTs) *(no login needed — explores the live 48-node / 384-GPU PostgreSQL backend in `us-east-2`)*
 
 ![Handoff Board Cluster Grid](docs/prod-01-cluster.png)
 
