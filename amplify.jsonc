@@ -1,0 +1,35 @@
+// Handoff Board: AWS Amplify Gen 3 app configuration.
+// Hosting (Vite static build) + managed Postgres backend with Data API and email/password sign-in.
+{
+  "name": "handoff-board",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    // Vite writes the static site to dist (no framework adapter needed).
+    "output_directory": "dist"
+  },
+  // Single-page app: unknown extension-less paths serve index.html.
+  "spa_fallback": "/index.html",
+  "backend": {
+    // Sign-in settings. Writing this block replaces the defaults, so emailAndPassword stays enabled.
+    "auth": {
+      "appName": "Handoff Board",
+      "emailAndPassword": {
+        "enabled": true,
+        "minPasswordLength": 10
+      }
+      // Deployed backends already trust the app's own Amplify URLs.
+      // Add "trustedOrigins": ["http://localhost:5173"] only for a dev server started outside `local run`.
+    },
+    "database": {
+      // Basic (free) plan minimums.
+      "maxBackendCapacityUnits": 1,
+      "backupRetentionDays": 1
+    },
+    "migrationsDir": "migrations"
+  },
+  "env": {
+    "preview": {},
+    "production": {}
+  }
+}

@@ -1,0 +1,3 @@
+$ aws agent-toolkit add-skill --skill-name aws-amplify --region us-east-1 --no-sign-request
+  Installed aws-amplify (v3) to Cursor — ~/.cursor/skills.
+exit=0

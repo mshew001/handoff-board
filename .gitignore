@@ -1,0 +1,11 @@
+node_modules/
+dist/
+/.amplify/
+amplify.local.json
+.secrets/
+.env
+.env.*
+!.env.example
+*.log
+*.mp4
+*.webm

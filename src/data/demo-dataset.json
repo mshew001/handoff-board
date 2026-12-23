@@ -1,0 +1,4272 @@
+{
+  "clusters": [
+    {
+      "id": "aurora-hpc",
+      "name": "Aurora HPC/AI Cluster",
+      "description": "Demo 48-node Slurm + Kubernetes GPU cluster, 8x NVIDIA H100 SXM per node, InfiniBand NDR fat tree with 6 leaf switches.",
+      "node_count": 48,
+      "gpu_count": 384,
+      "schedulers": [
+        "slurm",
+        "kubernetes"
+      ],
+      "snapshot_at": "2026-12-22T23:00:00Z"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "gpu-01",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-01",
+      "rack": "rack-A",
+      "ib_leaf": "ib-leaf-01",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 96,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 92,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 88,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 91,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482913",
+      "job_name": "llm-70b-pretrain",
+      "job_user": "nlp-team",
+      "job_remaining_hours": 36
+    },
+    {
+      "id": "gpu-02",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-02",
+      "rack": "rack-A",
+      "ib_leaf": "ib-leaf-01",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 86,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 97,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 93,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 53,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 56,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 96,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482913",
+      "job_name": "llm-70b-pretrain",
+      "job_user": "nlp-team",
+      "job_remaining_hours": 36
+    },
+    {
+      "id": "gpu-03",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-03",
+      "rack": "rack-A",
+      "ib_leaf": "ib-leaf-01",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 91,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 87,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 98,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 86,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482913",
+      "job_name": "llm-70b-pretrain",
+      "job_user": "nlp-team",
+      "job_remaining_hours": 36
+    },
+    {
+      "id": "gpu-04",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-04",
+      "rack": "rack-A",
+      "ib_leaf": "ib-leaf-01",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 96,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 92,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 88,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 53,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 56,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 91,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482913",
+      "job_name": "llm-70b-pretrain",
+      "job_user": "nlp-team",
+      "job_remaining_hours": 36
+    },
+    {
+      "id": "gpu-05",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-05",
+      "rack": "rack-A",
+      "ib_leaf": "ib-leaf-01",
+      "status": "drained",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "offline",
+          "temp_c": 31,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "offline",
+          "temp_c": 32,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "offline",
+          "temp_c": 33,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "failed",
+          "temp_c": 34,
+          "utilization_pct": 0,
+          "xid": 79
+        },
+        {
+          "index": 4,
+          "status": "offline",
+          "temp_c": 31,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "offline",
+          "temp_c": 32,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "offline",
+          "temp_c": 33,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "offline",
+          "temp_c": 34,
+          "utilization_pct": 0,
+          "xid": null
+        }
+      ],
+      "drain_reason": "XID 79: GPU 3 fallen off the bus (repeated twice in 24h)",
+      "rma_status": "queued",
+      "job_id": null,
+      "job_name": null,
+      "job_user": null,
+      "job_remaining_hours": null
+    },
+    {
+      "id": "gpu-06",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-06",
+      "rack": "rack-A",
+      "ib_leaf": "ib-leaf-01",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 91,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 87,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 98,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 53,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 56,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 86,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482913",
+      "job_name": "llm-70b-pretrain",
+      "job_user": "nlp-team",
+      "job_remaining_hours": 36
+    },
+    {
+      "id": "gpu-07",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-07",
+      "rack": "rack-A",
+      "ib_leaf": "ib-leaf-01",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 96,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 92,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 88,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 91,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482913",
+      "job_name": "llm-70b-pretrain",
+      "job_user": "nlp-team",
+      "job_remaining_hours": 36
+    },
+    {
+      "id": "gpu-08",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-08",
+      "rack": "rack-A",
+      "ib_leaf": "ib-leaf-01",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 86,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 97,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 93,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 53,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 56,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 96,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482913",
+      "job_name": "llm-70b-pretrain",
+      "job_user": "nlp-team",
+      "job_remaining_hours": 36
+    },
+    {
+      "id": "gpu-09",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-09",
+      "rack": "rack-B",
+      "ib_leaf": "ib-leaf-02",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 91,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 87,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 98,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 86,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482913",
+      "job_name": "llm-70b-pretrain",
+      "job_user": "nlp-team",
+      "job_remaining_hours": 36
+    },
+    {
+      "id": "gpu-10",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-10",
+      "rack": "rack-B",
+      "ib_leaf": "ib-leaf-02",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 96,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 92,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 88,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 53,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 56,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 91,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482913",
+      "job_name": "llm-70b-pretrain",
+      "job_user": "nlp-team",
+      "job_remaining_hours": 36
+    },
+    {
+      "id": "gpu-11",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-11",
+      "rack": "rack-B",
+      "ib_leaf": "ib-leaf-02",
+      "status": "critical",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "critical",
+          "temp_c": 65,
+          "utilization_pct": 86,
+          "xid": 79
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 97,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 93,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "critical",
+          "temp_c": 60,
+          "utilization_pct": 89,
+          "xid": 79
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 96,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482913",
+      "job_name": "llm-70b-pretrain",
+      "job_user": "nlp-team",
+      "job_remaining_hours": 36
+    },
+    {
+      "id": "gpu-12",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-12",
+      "rack": "rack-B",
+      "ib_leaf": "ib-leaf-02",
+      "status": "critical",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "critical",
+          "temp_c": 52,
+          "utilization_pct": 84,
+          "xid": 79
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 91,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 87,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 98,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 53,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 56,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 86,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482913",
+      "job_name": "llm-70b-pretrain",
+      "job_user": "nlp-team",
+      "job_remaining_hours": 36
+    },
+    {
+      "id": "gpu-13",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-13",
+      "rack": "rack-B",
+      "ib_leaf": "ib-leaf-02",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 96,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 92,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 88,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 91,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482913",
+      "job_name": "llm-70b-pretrain",
+      "job_user": "nlp-team",
+      "job_remaining_hours": 36
+    },
+    {
+      "id": "gpu-14",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-14",
+      "rack": "rack-B",
+      "ib_leaf": "ib-leaf-02",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 86,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 97,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 93,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 53,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 56,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 96,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482913",
+      "job_name": "llm-70b-pretrain",
+      "job_user": "nlp-team",
+      "job_remaining_hours": 36
+    },
+    {
+      "id": "gpu-15",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-15",
+      "rack": "rack-B",
+      "ib_leaf": "ib-leaf-02",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 91,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 87,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 98,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 86,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482913",
+      "job_name": "llm-70b-pretrain",
+      "job_user": "nlp-team",
+      "job_remaining_hours": 36
+    },
+    {
+      "id": "gpu-16",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-16",
+      "rack": "rack-B",
+      "ib_leaf": "ib-leaf-02",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 96,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 92,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 88,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 53,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 56,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 91,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482913",
+      "job_name": "llm-70b-pretrain",
+      "job_user": "nlp-team",
+      "job_remaining_hours": 36
+    },
+    {
+      "id": "gpu-17",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-17",
+      "rack": "rack-C",
+      "ib_leaf": "ib-leaf-03",
+      "status": "healthy",
+      "scheduler": "kubernetes",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 86,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 97,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 93,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 96,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "k8s-train-aurora-7f3c",
+      "job_name": "aurora-moe-finetune",
+      "job_user": "research-moe",
+      "job_remaining_hours": 9
+    },
+    {
+      "id": "gpu-18",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-18",
+      "rack": "rack-C",
+      "ib_leaf": "ib-leaf-03",
+      "status": "healthy",
+      "scheduler": "kubernetes",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 91,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 87,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 98,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 53,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 56,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 86,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "k8s-train-aurora-7f3c",
+      "job_name": "aurora-moe-finetune",
+      "job_user": "research-moe",
+      "job_remaining_hours": 9
+    },
+    {
+      "id": "gpu-19",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-19",
+      "rack": "rack-C",
+      "ib_leaf": "ib-leaf-03",
+      "status": "warning",
+      "scheduler": "kubernetes",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 96,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 92,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "warning",
+          "temp_c": 57,
+          "utilization_pct": 88,
+          "xid": 63
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 91,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "k8s-train-aurora-7f3c",
+      "job_name": "aurora-moe-finetune",
+      "job_user": "research-moe",
+      "job_remaining_hours": 9
+    },
+    {
+      "id": "gpu-20",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-20",
+      "rack": "rack-C",
+      "ib_leaf": "ib-leaf-03",
+      "status": "healthy",
+      "scheduler": "kubernetes",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 86,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 97,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 93,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 53,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 56,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 96,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "k8s-train-aurora-7f3c",
+      "job_name": "aurora-moe-finetune",
+      "job_user": "research-moe",
+      "job_remaining_hours": 9
+    },
+    {
+      "id": "gpu-21",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-21",
+      "rack": "rack-C",
+      "ib_leaf": "ib-leaf-03",
+      "status": "healthy",
+      "scheduler": "kubernetes",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 91,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 87,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 98,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 86,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "k8s-train-aurora-7f3c",
+      "job_name": "aurora-moe-finetune",
+      "job_user": "research-moe",
+      "job_remaining_hours": 9
+    },
+    {
+      "id": "gpu-22",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-22",
+      "rack": "rack-C",
+      "ib_leaf": "ib-leaf-03",
+      "status": "healthy",
+      "scheduler": "kubernetes",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 96,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 92,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 88,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 53,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 56,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 91,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "k8s-train-aurora-7f3c",
+      "job_name": "aurora-moe-finetune",
+      "job_user": "research-moe",
+      "job_remaining_hours": 9
+    },
+    {
+      "id": "gpu-23",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-23",
+      "rack": "rack-C",
+      "ib_leaf": "ib-leaf-03",
+      "status": "warning",
+      "scheduler": "kubernetes",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "warning",
+          "temp_c": 87,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 86,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 97,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 93,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "warning",
+          "temp_c": 93,
+          "utilization_pct": 96,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "k8s-train-aurora-7f3c",
+      "job_name": "aurora-moe-finetune",
+      "job_user": "research-moe",
+      "job_remaining_hours": 9
+    },
+    {
+      "id": "gpu-24",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-24",
+      "rack": "rack-C",
+      "ib_leaf": "ib-leaf-03",
+      "status": "healthy",
+      "scheduler": "kubernetes",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 91,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 87,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 98,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 53,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 56,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 86,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "k8s-train-aurora-7f3c",
+      "job_name": "aurora-moe-finetune",
+      "job_user": "research-moe",
+      "job_remaining_hours": 9
+    },
+    {
+      "id": "gpu-25",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-25",
+      "rack": "rack-D",
+      "ib_leaf": "ib-leaf-04",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 96,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 92,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 88,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 91,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482977",
+      "job_name": "vision-vit-h-train",
+      "job_user": "cv-lab",
+      "job_remaining_hours": 5
+    },
+    {
+      "id": "gpu-26",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-26",
+      "rack": "rack-D",
+      "ib_leaf": "ib-leaf-04",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 86,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 97,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 93,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 53,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 56,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 96,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482977",
+      "job_name": "vision-vit-h-train",
+      "job_user": "cv-lab",
+      "job_remaining_hours": 5
+    },
+    {
+      "id": "gpu-27",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-27",
+      "rack": "rack-D",
+      "ib_leaf": "ib-leaf-04",
+      "status": "warning",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 91,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 87,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 98,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "warning",
+          "temp_c": 83,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "warning",
+          "temp_c": 84,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "warning",
+          "temp_c": 85,
+          "utilization_pct": 86,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482977",
+      "job_name": "vision-vit-h-train",
+      "job_user": "cv-lab",
+      "job_remaining_hours": 5
+    },
+    {
+      "id": "gpu-28",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-28",
+      "rack": "rack-D",
+      "ib_leaf": "ib-leaf-04",
+      "status": "warning",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 96,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 92,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 88,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "warning",
+          "temp_c": 83,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "warning",
+          "temp_c": 84,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "warning",
+          "temp_c": 85,
+          "utilization_pct": 91,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482977",
+      "job_name": "vision-vit-h-train",
+      "job_user": "cv-lab",
+      "job_remaining_hours": 5
+    },
+    {
+      "id": "gpu-29",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-29",
+      "rack": "rack-D",
+      "ib_leaf": "ib-leaf-04",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 86,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 97,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 93,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 96,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482977",
+      "job_name": "vision-vit-h-train",
+      "job_user": "cv-lab",
+      "job_remaining_hours": 5
+    },
+    {
+      "id": "gpu-30",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-30",
+      "rack": "rack-D",
+      "ib_leaf": "ib-leaf-04",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 91,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 87,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 98,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 53,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 56,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 86,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-482977",
+      "job_name": "vision-vit-h-train",
+      "job_user": "cv-lab",
+      "job_remaining_hours": 5
+    },
+    {
+      "id": "gpu-31",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-31",
+      "rack": "rack-D",
+      "ib_leaf": "ib-leaf-04",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 0,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": null,
+      "job_name": null,
+      "job_user": null,
+      "job_remaining_hours": null
+    },
+    {
+      "id": "gpu-32",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-32",
+      "rack": "rack-D",
+      "ib_leaf": "ib-leaf-04",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 53,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 56,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 0,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": null,
+      "job_name": null,
+      "job_user": null,
+      "job_remaining_hours": null
+    },
+    {
+      "id": "gpu-33",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-33",
+      "rack": "rack-E",
+      "ib_leaf": "ib-leaf-05",
+      "status": "healthy",
+      "scheduler": "kubernetes",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 91,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 87,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 98,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 86,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "k8s-infer-serve-2b91",
+      "job_name": "llm-serve-replicas",
+      "job_user": "serving",
+      "job_remaining_hours": 72
+    },
+    {
+      "id": "gpu-34",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-34",
+      "rack": "rack-E",
+      "ib_leaf": "ib-leaf-05",
+      "status": "healthy",
+      "scheduler": "kubernetes",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 96,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 92,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 88,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 53,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 56,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 91,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "k8s-infer-serve-2b91",
+      "job_name": "llm-serve-replicas",
+      "job_user": "serving",
+      "job_remaining_hours": 72
+    },
+    {
+      "id": "gpu-35",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-35",
+      "rack": "rack-E",
+      "ib_leaf": "ib-leaf-05",
+      "status": "healthy",
+      "scheduler": "kubernetes",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 86,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 97,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 93,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 96,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "k8s-infer-serve-2b91",
+      "job_name": "llm-serve-replicas",
+      "job_user": "serving",
+      "job_remaining_hours": 72
+    },
+    {
+      "id": "gpu-36",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-36",
+      "rack": "rack-E",
+      "ib_leaf": "ib-leaf-05",
+      "status": "healthy",
+      "scheduler": "kubernetes",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 91,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 87,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 98,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 53,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 56,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 86,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "k8s-infer-serve-2b91",
+      "job_name": "llm-serve-replicas",
+      "job_user": "serving",
+      "job_remaining_hours": 72
+    },
+    {
+      "id": "gpu-37",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-37",
+      "rack": "rack-E",
+      "ib_leaf": "ib-leaf-05",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 0,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": null,
+      "job_name": null,
+      "job_user": null,
+      "job_remaining_hours": null
+    },
+    {
+      "id": "gpu-38",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-38",
+      "rack": "rack-E",
+      "ib_leaf": "ib-leaf-05",
+      "status": "drained",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "offline",
+          "temp_c": 31,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "offline",
+          "temp_c": 32,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "offline",
+          "temp_c": 33,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "offline",
+          "temp_c": 34,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "offline",
+          "temp_c": 31,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "offline",
+          "temp_c": 32,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "offline",
+          "temp_c": 33,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "offline",
+          "temp_c": 34,
+          "utilization_pct": 0,
+          "xid": null
+        }
+      ],
+      "drain_reason": "Scheduled firmware + driver upgrade (550.x -> 560.x)",
+      "rma_status": "none",
+      "job_id": null,
+      "job_name": null,
+      "job_user": null,
+      "job_remaining_hours": null
+    },
+    {
+      "id": "gpu-39",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-39",
+      "rack": "rack-E",
+      "ib_leaf": "ib-leaf-05",
+      "status": "healthy",
+      "scheduler": "kubernetes",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 0,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": null,
+      "job_name": null,
+      "job_user": null,
+      "job_remaining_hours": null
+    },
+    {
+      "id": "gpu-40",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-40",
+      "rack": "rack-E",
+      "ib_leaf": "ib-leaf-05",
+      "status": "maintenance",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "offline",
+          "temp_c": 31,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "offline",
+          "temp_c": 32,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "offline",
+          "temp_c": 33,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "offline",
+          "temp_c": 34,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "offline",
+          "temp_c": 31,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "offline",
+          "temp_c": 32,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "offline",
+          "temp_c": 33,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "offline",
+          "temp_c": 34,
+          "utilization_pct": 0,
+          "xid": null
+        }
+      ],
+      "drain_reason": "RMA: PSU replacement in progress by datacenter techs",
+      "rma_status": "in_progress",
+      "job_id": null,
+      "job_name": null,
+      "job_user": null,
+      "job_remaining_hours": null
+    },
+    {
+      "id": "gpu-41",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-41",
+      "rack": "rack-F",
+      "ib_leaf": "ib-leaf-06",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 86,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 97,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 93,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 96,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-483002",
+      "job_name": "rlhf-reward-sweep",
+      "job_user": "align-team",
+      "job_remaining_hours": 14
+    },
+    {
+      "id": "gpu-42",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-42",
+      "rack": "rack-F",
+      "ib_leaf": "ib-leaf-06",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 91,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 87,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 98,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 53,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 56,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 86,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-483002",
+      "job_name": "rlhf-reward-sweep",
+      "job_user": "align-team",
+      "job_remaining_hours": 14
+    },
+    {
+      "id": "gpu-43",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-43",
+      "rack": "rack-F",
+      "ib_leaf": "ib-leaf-06",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 96,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 92,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 88,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 84,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 95,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 91,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-483002",
+      "job_name": "rlhf-reward-sweep",
+      "job_user": "align-team",
+      "job_remaining_hours": 14
+    },
+    {
+      "id": "gpu-44",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-44",
+      "rack": "rack-F",
+      "ib_leaf": "ib-leaf-06",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 94,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 90,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 86,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 97,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 93,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 53,
+          "utilization_pct": 89,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 56,
+          "utilization_pct": 85,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 96,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": "slurm-483002",
+      "job_name": "rlhf-reward-sweep",
+      "job_user": "align-team",
+      "job_remaining_hours": 14
+    },
+    {
+      "id": "gpu-45",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-45",
+      "rack": "rack-F",
+      "ib_leaf": "ib-leaf-06",
+      "status": "healthy",
+      "scheduler": "kubernetes",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 0,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": null,
+      "job_name": null,
+      "job_user": null,
+      "job_remaining_hours": null
+    },
+    {
+      "id": "gpu-46",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-46",
+      "rack": "rack-F",
+      "ib_leaf": "ib-leaf-06",
+      "status": "drained",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "offline",
+          "temp_c": 31,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "offline",
+          "temp_c": 32,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "offline",
+          "temp_c": 33,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "offline",
+          "temp_c": 34,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "offline",
+          "temp_c": 31,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "offline",
+          "temp_c": 32,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "failed",
+          "temp_c": 33,
+          "utilization_pct": 0,
+          "xid": 48
+        },
+        {
+          "index": 7,
+          "status": "offline",
+          "temp_c": 34,
+          "utilization_pct": 0,
+          "xid": null
+        }
+      ],
+      "drain_reason": "XID 48: double-bit ECC error on GPU 6",
+      "rma_status": "scheduled",
+      "job_id": null,
+      "job_name": null,
+      "job_user": null,
+      "job_remaining_hours": null
+    },
+    {
+      "id": "gpu-47",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-47",
+      "rack": "rack-F",
+      "ib_leaf": "ib-leaf-06",
+      "status": "healthy",
+      "scheduler": "slurm",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 62,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 65,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 54,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 57,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 60,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 63,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 0,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": null,
+      "job_name": null,
+      "job_user": null,
+      "job_remaining_hours": null
+    },
+    {
+      "id": "gpu-48",
+      "cluster_id": "aurora-hpc",
+      "hostname": "gpu-48",
+      "rack": "rack-F",
+      "ib_leaf": "ib-leaf-06",
+      "status": "healthy",
+      "scheduler": "kubernetes",
+      "gpu_model": "NVIDIA H100 SXM 80GB",
+      "gpu_count": 8,
+      "gpus": [
+        {
+          "index": 0,
+          "status": "healthy",
+          "temp_c": 52,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 1,
+          "status": "healthy",
+          "temp_c": 55,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 2,
+          "status": "healthy",
+          "temp_c": 58,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 3,
+          "status": "healthy",
+          "temp_c": 61,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 4,
+          "status": "healthy",
+          "temp_c": 64,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 5,
+          "status": "healthy",
+          "temp_c": 53,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 6,
+          "status": "healthy",
+          "temp_c": 56,
+          "utilization_pct": 0,
+          "xid": null
+        },
+        {
+          "index": 7,
+          "status": "healthy",
+          "temp_c": 59,
+          "utilization_pct": 0,
+          "xid": null
+        }
+      ],
+      "drain_reason": null,
+      "rma_status": "none",
+      "job_id": null,
+      "job_name": null,
+      "job_user": null,
+      "job_remaining_hours": null
+    }
+  ],
+  "telemetry_events": [
+    {
+      "id": "evt-0001",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-03",
+      "gpu_index": null,
+      "kind": "job_start",
+      "xid_code": null,
+      "severity": "info",
+      "message": "slurm-482913 llm-70b-pretrain started on 16 nodes",
+      "job_id": "slurm-482913",
+      "ib_leaf": null,
+      "occurred_at": "2026-12-21T09:12:00Z"
+    },
+    {
+      "id": "evt-0002",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-20",
+      "gpu_index": 2,
+      "kind": "ecc",
+      "xid_code": null,
+      "severity": "info",
+      "message": "Corrected ECC count 3 on GPU 2 (below threshold)",
+      "job_id": "k8s-train-aurora-7f3c",
+      "ib_leaf": null,
+      "occurred_at": "2026-12-21T14:40:00Z"
+    },
+    {
+      "id": "evt-0003",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-35",
+      "gpu_index": 5,
+      "kind": "thermal",
+      "xid_code": null,
+      "severity": "info",
+      "message": "GPU 5 inlet temperature 61C, within limits",
+      "job_id": "k8s-infer-serve-2b91",
+      "ib_leaf": null,
+      "occurred_at": "2026-12-21T22:05:00Z"
+    },
+    {
+      "id": "evt-0004",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-44",
+      "gpu_index": 0,
+      "kind": "ecc",
+      "xid_code": null,
+      "severity": "info",
+      "message": "Corrected ECC count 1 on GPU 0",
+      "job_id": "slurm-483002",
+      "ib_leaf": null,
+      "occurred_at": "2026-12-22T03:30:00Z"
+    },
+    {
+      "id": "evt-0005",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-05",
+      "gpu_index": 3,
+      "kind": "xid",
+      "xid_code": 79,
+      "severity": "critical",
+      "message": "XID 79: GPU has fallen off the bus (GPU 3)",
+      "job_id": null,
+      "ib_leaf": null,
+      "occurred_at": "2026-12-21T18:22:00Z"
+    },
+    {
+      "id": "evt-0006",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-05",
+      "gpu_index": 3,
+      "kind": "xid",
+      "xid_code": 79,
+      "severity": "critical",
+      "message": "XID 79: GPU has fallen off the bus (GPU 3) after reboot",
+      "job_id": null,
+      "ib_leaf": null,
+      "occurred_at": "2026-12-22T05:47:00Z"
+    },
+    {
+      "id": "evt-0007",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-05",
+      "gpu_index": 3,
+      "kind": "drain",
+      "xid_code": null,
+      "severity": "warning",
+      "message": "Node drained by on-call: repeated XID 79 on GPU 3; queued for RMA",
+      "job_id": null,
+      "ib_leaf": null,
+      "occurred_at": "2026-12-22T06:10:00Z"
+    },
+    {
+      "id": "evt-0008",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-11",
+      "gpu_index": 2,
+      "kind": "xid",
+      "xid_code": 79,
+      "severity": "critical",
+      "message": "XID 79: GPU has fallen off the bus (GPU 2)",
+      "job_id": "slurm-482913",
+      "ib_leaf": null,
+      "occurred_at": "2026-12-22T20:41:00Z"
+    },
+    {
+      "id": "evt-0009",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-11",
+      "gpu_index": 5,
+      "kind": "xid",
+      "xid_code": 79,
+      "severity": "critical",
+      "message": "XID 79: GPU has fallen off the bus (GPU 5)",
+      "job_id": "slurm-482913",
+      "ib_leaf": null,
+      "occurred_at": "2026-12-22T20:43:00Z"
+    },
+    {
+      "id": "evt-0010",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-12",
+      "gpu_index": 0,
+      "kind": "xid",
+      "xid_code": 79,
+      "severity": "critical",
+      "message": "XID 79: GPU has fallen off the bus (GPU 0)",
+      "job_id": "slurm-482913",
+      "ib_leaf": null,
+      "occurred_at": "2026-12-22T20:52:00Z"
+    },
+    {
+      "id": "evt-0011",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-11",
+      "gpu_index": null,
+      "kind": "job_failed",
+      "xid_code": null,
+      "severity": "critical",
+      "message": "slurm-482913 step 0 rank 82 lost: CUDA error",
+      "job_id": "slurm-482913",
+      "ib_leaf": null,
+      "occurred_at": "2026-12-22T20:44:00Z"
+    },
+    {
+      "id": "evt-0012",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-11",
+      "gpu_index": null,
+      "kind": "ib_flap",
+      "xid_code": null,
+      "severity": "warning",
+      "message": "ib0 port flapped 4 times in 5 min (leaf ib-leaf-02 port 11)",
+      "job_id": "slurm-482913",
+      "ib_leaf": "ib-leaf-02",
+      "occurred_at": "2026-12-22T20:36:00Z"
+    },
+    {
+      "id": "evt-0013",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-12",
+      "gpu_index": null,
+      "kind": "ib_link_down",
+      "xid_code": null,
+      "severity": "critical",
+      "message": "ib0 link down for 42 s (leaf ib-leaf-02 port 12)",
+      "job_id": "slurm-482913",
+      "ib_leaf": "ib-leaf-02",
+      "occurred_at": "2026-12-22T20:38:00Z"
+    },
+    {
+      "id": "evt-0014",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-11",
+      "gpu_index": null,
+      "kind": "ib_flap",
+      "xid_code": null,
+      "severity": "warning",
+      "message": "ib0 port flapped again; symbol error counter rising",
+      "job_id": "slurm-482913",
+      "ib_leaf": "ib-leaf-02",
+      "occurred_at": "2026-12-22T20:47:00Z"
+    },
+    {
+      "id": "evt-0015",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-12",
+      "gpu_index": null,
+      "kind": "ib_flap",
+      "xid_code": null,
+      "severity": "warning",
+      "message": "ib0 port flapped 3 times (leaf ib-leaf-02 port 12)",
+      "job_id": "slurm-482913",
+      "ib_leaf": "ib-leaf-02",
+      "occurred_at": "2026-12-22T20:49:00Z"
+    },
+    {
+      "id": "evt-0016",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-19",
+      "gpu_index": 4,
+      "kind": "xid",
+      "xid_code": 63,
+      "severity": "warning",
+      "message": "XID 63: ECC page retirement / row remapping event on GPU 4",
+      "job_id": "k8s-train-aurora-7f3c",
+      "ib_leaf": null,
+      "occurred_at": "2026-12-22T16:15:00Z"
+    },
+    {
+      "id": "evt-0017",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-19",
+      "gpu_index": 4,
+      "kind": "ecc",
+      "xid_code": null,
+      "severity": "warning",
+      "message": "Uncorrectable ECC pending remap on GPU 4; remapped rows 7/512",
+      "job_id": "k8s-train-aurora-7f3c",
+      "ib_leaf": null,
+      "occurred_at": "2026-12-22T19:02:00Z"
+    },
+    {
+      "id": "evt-0018",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-23",
+      "gpu_index": 1,
+      "kind": "thermal",
+      "xid_code": null,
+      "severity": "warning",
+      "message": "GPU 1 temperature 87C, approaching slowdown threshold 90C",
+      "job_id": "k8s-train-aurora-7f3c",
+      "ib_leaf": null,
+      "occurred_at": "2026-12-22T21:20:00Z"
+    },
+    {
+      "id": "evt-0019",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-23",
+      "gpu_index": 7,
+      "kind": "thermal",
+      "xid_code": null,
+      "severity": "warning",
+      "message": "GPU 7 temperature 93C, clocks throttled",
+      "job_id": "k8s-train-aurora-7f3c",
+      "ib_leaf": null,
+      "occurred_at": "2026-12-22T21:26:00Z"
+    },
+    {
+      "id": "evt-0020",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-27",
+      "gpu_index": null,
+      "kind": "power",
+      "xid_code": null,
+      "severity": "warning",
+      "message": "Node power draw 9.8 kW, 12% above rack D baseline",
+      "job_id": "slurm-482977",
+      "ib_leaf": null,
+      "occurred_at": "2026-12-22T22:10:00Z"
+    },
+    {
+      "id": "evt-0021",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-28",
+      "gpu_index": null,
+      "kind": "power",
+      "xid_code": null,
+      "severity": "warning",
+      "message": "Node power draw 10.1 kW, 15% above rack D baseline",
+      "job_id": "slurm-482977",
+      "ib_leaf": null,
+      "occurred_at": "2026-12-22T22:14:00Z"
+    },
+    {
+      "id": "evt-0022",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-46",
+      "gpu_index": 6,
+      "kind": "xid",
+      "xid_code": 48,
+      "severity": "critical",
+      "message": "XID 48: double-bit ECC error on GPU 6",
+      "job_id": null,
+      "ib_leaf": null,
+      "occurred_at": "2026-12-22T11:03:00Z"
+    },
+    {
+      "id": "evt-0023",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-46",
+      "gpu_index": 6,
+      "kind": "drain",
+      "xid_code": null,
+      "severity": "warning",
+      "message": "Node drained: DBE on GPU 6; RMA scheduled",
+      "job_id": null,
+      "ib_leaf": null,
+      "occurred_at": "2026-12-22T11:15:00Z"
+    },
+    {
+      "id": "evt-0024",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-38",
+      "gpu_index": null,
+      "kind": "drain",
+      "xid_code": null,
+      "severity": "info",
+      "message": "Node drained for scheduled firmware upgrade",
+      "job_id": null,
+      "ib_leaf": null,
+      "occurred_at": "2026-12-22T12:00:00Z"
+    },
+    {
+      "id": "evt-0025",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-40",
+      "gpu_index": null,
+      "kind": "drain",
+      "xid_code": null,
+      "severity": "info",
+      "message": "Node drained for PSU RMA",
+      "job_id": null,
+      "ib_leaf": null,
+      "occurred_at": "2026-12-22T08:30:00Z"
+    }
+  ],
+  "incidents": [
+    {
+      "id": "inc-xid79-gpu-05",
+      "cluster_id": "aurora-hpc",
+      "grouping_key": "xid:79:gpu-05",
+      "title": "XID 79 fallen off the bus on gpu-05",
+      "severity": "P2",
+      "status": "resolved",
+      "rule": "xid_pattern",
+      "root_cause": "GPU 3 hardware fault (PCIe link lost twice)",
+      "confidence": 0.9,
+      "affected_nodes": [
+        "gpu-05"
+      ],
+      "affected_gpus": 8,
+      "blocked_jobs": [],
+      "gpu_hours_at_risk": 0,
+      "explanation": "Repeated XID 79 on the same GPU; node drained and queued for RMA.",
+      "acknowledged_by": "M. Haddad",
+      "acknowledged_at": "2026-12-22T05:55:00Z",
+      "resolved_at": "2026-12-22T06:10:00Z",
+      "notes": "Vendor ticket opened."
+    },
+    {
+      "id": "inc-xid48-gpu-46",
+      "cluster_id": "aurora-hpc",
+      "grouping_key": "xid:48:gpu-46",
+      "title": "XID 48 double-bit ECC on gpu-46",
+      "severity": "P2",
+      "status": "resolved",
+      "rule": "xid_pattern",
+      "root_cause": "GPU 6 HBM double-bit ECC error",
+      "confidence": 0.88,
+      "affected_nodes": [
+        "gpu-46"
+      ],
+      "affected_gpus": 8,
+      "blocked_jobs": [],
+      "gpu_hours_at_risk": 0,
+      "explanation": "DBE on GPU 6; node drained and RMA scheduled.",
+      "acknowledged_by": "R. Okafor",
+      "acknowledged_at": "2026-12-22T11:08:00Z",
+      "resolved_at": "2026-12-22T11:15:00Z",
+      "notes": "RMA scheduled for Dec 23."
+    },
+    {
+      "id": "inc-xid79-rack-b",
+      "cluster_id": "aurora-hpc",
+      "grouping_key": "xid:79:rack-B",
+      "title": "XID 79 pattern across gpu-11 and gpu-12",
+      "severity": "P1",
+      "status": "acknowledged",
+      "rule": "xid_pattern",
+      "root_cause": "Likely ib-leaf-02 instability cascading into GPU resets",
+      "confidence": 0.74,
+      "affected_nodes": [
+        "gpu-11",
+        "gpu-12"
+      ],
+      "affected_gpus": 16,
+      "blocked_jobs": [
+        "slurm-482913"
+      ],
+      "gpu_hours_at_risk": 144,
+      "explanation": "Three XID 79 events on two rack B nodes within 11 minutes.",
+      "acknowledged_by": "S. Lindqvist",
+      "acknowledged_at": "2026-12-22T21:05:00Z",
+      "resolved_at": null,
+      "notes": "Asked fabric team to check ib-leaf-02 port counters."
+    }
+  ],
+  "handoff_shifts": [
+    {
+      "id": "shift-2026-12-21-day",
+      "cluster_id": "aurora-hpc",
+      "shift_label": "Dec 21 day shift (06:00-14:00 ET)",
+      "outgoing_lead": "R. Okafor",
+      "incoming_lead": "S. Lindqvist",
+      "starts_at": "2026-12-21T11:00:00Z",
+      "ends_at": "2026-12-21T19:00:00Z",
+      "summary": "llm-70b-pretrain started on gpu-01..gpu-16 (128 GPUs). No hardware faults. IB fabric clean.",
+      "notes": "Baseline run. Watch checkpoint throughput on scratch filesystem.",
+      "checklist": [
+        {
+          "id": "fabric",
+          "label": "Reviewed InfiniBand fabric counters",
+          "done": true
+        },
+        {
+          "id": "drained",
+          "label": "Confirmed drained nodes and RMA queue",
+          "done": true
+        },
+        {
+          "id": "jobs",
+          "label": "Checked long-running training jobs",
+          "done": true
+        }
+      ],
+      "brief_markdown": null
+    },
+    {
+      "id": "shift-2026-12-21-evening",
+      "cluster_id": "aurora-hpc",
+      "shift_label": "Dec 21 evening shift (14:00-22:00 ET)",
+      "outgoing_lead": "S. Lindqvist",
+      "incoming_lead": "M. Haddad",
+      "starts_at": "2026-12-21T19:00:00Z",
+      "ends_at": "2026-12-22T03:00:00Z",
+      "summary": "gpu-05 XID 79 on GPU 3 at 13:22 ET; node rebooted and returned to service. Corrected ECC noise on gpu-20.",
+      "notes": "If gpu-05 throws XID 79 again, drain and queue RMA.",
+      "checklist": [
+        {
+          "id": "fabric",
+          "label": "Reviewed InfiniBand fabric counters",
+          "done": true
+        },
+        {
+          "id": "drained",
+          "label": "Confirmed drained nodes and RMA queue",
+          "done": true
+        },
+        {
+          "id": "jobs",
+          "label": "Checked long-running training jobs",
+          "done": true
+        }
+      ],
+      "brief_markdown": null
+    },
+    {
+      "id": "shift-2026-12-21-night",
+      "cluster_id": "aurora-hpc",
+      "shift_label": "Dec 21 night shift (22:00-06:00 ET)",
+      "outgoing_lead": "M. Haddad",
+      "incoming_lead": "R. Okafor",
+      "starts_at": "2026-12-22T03:00:00Z",
+      "ends_at": "2026-12-22T11:00:00Z",
+      "summary": "gpu-05 repeated XID 79 on GPU 3 at 00:47 ET. Drained at 01:10 ET and queued for RMA.",
+      "notes": "Vendor ticket open for gpu-05. gpu-40 PSU RMA scheduled for morning.",
+      "checklist": [
+        {
+          "id": "fabric",
+          "label": "Reviewed InfiniBand fabric counters",
+          "done": true
+        },
+        {
+          "id": "drained",
+          "label": "Confirmed drained nodes and RMA queue",
+          "done": true
+        },
+        {
+          "id": "jobs",
+          "label": "Checked long-running training jobs",
+          "done": true
+        }
+      ],
+      "brief_markdown": null
+    },
+    {
+      "id": "shift-2026-12-22-day",
+      "cluster_id": "aurora-hpc",
+      "shift_label": "Dec 22 day shift (06:00-14:00 ET)",
+      "outgoing_lead": "R. Okafor",
+      "incoming_lead": "S. Lindqvist",
+      "starts_at": "2026-12-22T11:00:00Z",
+      "ends_at": "2026-12-22T19:00:00Z",
+      "summary": "gpu-46 DBE on GPU 6, drained, RMA scheduled. gpu-40 PSU replacement started. gpu-38 drained for firmware upgrade.",
+      "notes": "Three nodes out (gpu-05, gpu-40, gpu-46). Capacity for large jobs is 45 nodes.",
+      "checklist": [
+        {
+          "id": "fabric",
+          "label": "Reviewed InfiniBand fabric counters",
+          "done": true
+        },
+        {
+          "id": "drained",
+          "label": "Confirmed drained nodes and RMA queue",
+          "done": true
+        },
+        {
+          "id": "jobs",
+          "label": "Checked long-running training jobs",
+          "done": true
+        }
+      ],
+      "brief_markdown": null
+    },
+    {
+      "id": "shift-2026-12-22-evening",
+      "cluster_id": "aurora-hpc",
+      "shift_label": "Dec 22 evening shift (14:00-22:00 ET, outgoing)",
+      "outgoing_lead": "S. Lindqvist",
+      "incoming_lead": "M. Haddad",
+      "starts_at": "2026-12-22T19:00:00Z",
+      "ends_at": "2026-12-23T03:00:00Z",
+      "summary": "Outgoing shift in progress. XID 79 cluster on gpu-11/gpu-12 with ib-leaf-02 flaps since 15:36 ET.",
+      "notes": "",
+      "checklist": [
+        {
+          "id": "fabric",
+          "label": "Reviewed InfiniBand fabric counters",
+          "done": false
+        },
+        {
+          "id": "drained",
+          "label": "Confirmed drained nodes and RMA queue",
+          "done": false
+        },
+        {
+          "id": "jobs",
+          "label": "Checked long-running training jobs",
+          "done": false
+        }
+      ],
+      "brief_markdown": null
+    }
+  ],
+  "diagnostic_uploads": [
+    {
+      "id": "diag-gpu-05-nvidia-bug-report",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-05",
+      "incident_id": "inc-xid79-gpu-05",
+      "filename": "gpu-05-dmesg-xid79.log",
+      "content_type": "text/plain",
+      "size_bytes": 172,
+      "content": "NVRM: Xid (PCI:0000:5b:00): 79, pid=0, GPU has fallen off the bus.\nNVRM: GPU 0000:5b:00.0: RmInitAdapter failed!\nnvidia-smi: Unable to determine the device handle for GPU3\n",
+      "uploaded_by_name": "M. Haddad"
+    },
+    {
+      "id": "diag-ib-leaf-02-counters",
+      "cluster_id": "aurora-hpc",
+      "node_id": "gpu-12",
+      "incident_id": "inc-xid79-rack-b",
+      "filename": "ib-leaf-02-port-counters.txt",
+      "content_type": "text/plain",
+      "size_bytes": 150,
+      "content": "ib-leaf-02 port 11: link_downed=7 symbol_errors=18422\nib-leaf-02 port 12: link_downed=5 symbol_errors=15310\nib-leaf-02 port 13: link_downed=0 symbol_errors=12\n",
+      "uploaded_by_name": "S. Lindqvist"
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "slurm-482913",
+      "job_name": "llm-70b-pretrain",
+      "scheduler": "slurm",
+      "user": "nlp-team",
+      "nodes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "remaining": 36
+    },
+    {
+      "job_id": "k8s-train-aurora-7f3c",
+      "job_name": "aurora-moe-finetune",
+      "scheduler": "kubernetes",
+      "user": "research-moe",
+      "nodes": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "remaining": 9
+    },
+    {
+      "job_id": "slurm-482977",
+      "job_name": "vision-vit-h-train",
+      "scheduler": "slurm",
+      "user": "cv-lab",
+      "nodes": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "remaining": 5
+    },
+    {
+      "job_id": "k8s-infer-serve-2b91",
+      "job_name": "llm-serve-replicas",
+      "scheduler": "kubernetes",
+      "user": "serving",
+      "nodes": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "remaining": 72
+    },
+    {
+      "job_id": "slurm-483002",
+      "job_name": "rlhf-reward-sweep",
+      "scheduler": "slurm",
+      "user": "align-team",
+      "nodes": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "remaining": 14
+    }
+  ]
+}

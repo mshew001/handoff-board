@@ -1,0 +1,213 @@
+Handoff Board - AWS Amplify Gen 3 preview deploy proof
+Generated: 2026-12-22 22:39 EST (America/New_York)
+Publishable keys are redacted. No secret keys, tokens or passwords are included.
+
+$ aws --version
+aws-cli/2.44.7 Python/3.14.10 Linux/6.12.115+ exe/x86_64.debian.13
+[exit 0]
+
+$ aws sts get-caller-identity
+{
+    "UserId": "942440127046",
+    "Account": "942440127046",
+    "Arn": "arn:aws:iam::942440127046:root"
+}
+[exit 0]
+
+$ aws amplifygen3 app list --region us-east-2
+NAME           UPDATED AT
+handoff-board  2026-12-22 22:30 EST
+[exit 0]
+
+Pre-deploy checks (local):
+$ npm run test
+ Test Files  1 passed (1)
+      Tests  34 passed (34)
+   Duration  388ms (transform 36%, import 31%, tests 31%, worker 2%)
+$ npm run build
+✓ built in 596ms
+$ npm run check:config
+
+> handoff-board@1.0.0 check:config
+> node scripts/check-amplify-config.mjs
+
+amplify.jsonc: valid JSONC; app "handoff-board"; deploy -> dist; backend auth + database configured
+migrations: 20261223025251_initial_schema.sql
+seed.sql: 6 inserts, all idempotent (ON CONFLICT DO NOTHING)
+
+$ cp amplify.jsonc /tmp/amplify.jsonc.bak
+$ diff /tmp/amplify.jsonc.bak amplify.jsonc
+(no differences: create left amplify.jsonc unchanged)
+
+Create (recorded earlier this session):
+$ aws amplifygen3 create --name handoff-board --region us-east-2 --yes
+Waiting for IAM role to become available...
+✓ App 'handoff-board' created successfully.
+Configuration file unchanged:
+    amplify.jsonc
+Website URL will be created after the first deployment.
+Environments created:
+  - preview  (default)
+  - production
+
+Deploy to preview (recorded earlier this session):
+$ aws amplifygen3 deploy --env preview --region us-east-2
+Deploying to App "handoff-board"
+→ Uploading files
+✓ Files uploaded in 0.4s
+IAM role still propagating; retrying in 2s (attempt 2/6)
+DeploymentID p2483nqm8n created in Environment preview!
+  ✓ Migrations applied in 2m 54s (1 applied)
+  ✓ Built in 5.0s
+  ✓ Deployed in 1.2s
+  ✓ Deployment succeeded! (3m 03s)
+  Visit:    https://preview-wz43--handoff-board.amplify.app
+✓ Backend READY on branch source-upload: 1 migration applied (20261223025251_initial_schema); /health answers 200
+✓ https://preview-wz43--handoff-board.amplify.app answers 200 after 1s
+Warning: Security lint NOT run: row level security on the migrated tables was not checked.
+  Why: The lint runs psql in the local backend image, and this machine has no verified one.
+  Run it: aws amplifygen3 db lint --env preview
+[exit 0]
+
+$ aws amplifygen3 app get --app handoff-board --region us-east-2 --output json
+{
+    "App": {
+        "AppName": "handoff-board",
+        "AppArn": "arn:aws:amplifygen3:us-east-2:942440127046:app/handoff-board",
+        "Web": {
+            "BuildConfig": {
+                "InstallCommand": "npm ci",
+                "BuildCommand": "npm run build",
+                "OutputDirectory": "dist"
+            }
+        },
+        "Backend": {
+            "MigrationsDirectory": "migrations",
+            "Status": "READY",
+            "DatabaseUsage": {
+                "LastUsedAt": "2026-12-22T22:35:37-05:00",
+                "MonthlyBackendCapacityUnitHours": 0.0
+            }
+        },
+        "CreatedAt": "2026-12-22T22:30:57.645000-05:00",
+        "UpdatedAt": "2026-12-22T22:30:57.645000-05:00"
+    },
+    "Backend": {
+        "Status": "READY",
+        "DatabaseUsage": {
+            "LastUsedAt": "2026-12-22T22:35:37-05:00",
+            "MonthlyBackendCapacityUnitHours": 0.0
+        }
+    },
+    "Security": {
+        "Firewall": "Secured by default"
+    },
+    "Environments": [
+        {
+            "name": "preview",
+            "type": "PREVIEW",
+            "url": "https://preview-wz43--handoff-board.amplify.app",
+            "applied_backend_config": {
+                "BranchName": "source-upload",
+                "Database": {
+                    "MaxBackendCapacityUnits": 1,
+                    "BackupRetentionDays": 1
+                },
+                "Auth": "{\"appName\":\"Handoff Board\",\"emailAndPassword\":{\"enabled\":true,\"minPasswordLength\":10}}"
+            }
+        },
+        {
+            "name": "production",
+            "type": "PRODUCTION",
+            "url": "-",
+            "applied_backend_config": null
+        }
+    ]
+}
+[exit 0]
+
+$ aws amplifygen3 backend info -e preview --region us-east-2 --output json
+{
+    "AppName": "handoff-board",
+    "EnvironmentName": "preview",
+    "BranchArn": "arn:aws:amplifygen3:us-east-2:942440127046:app/handoff-board/environment/preview/branch/source-upload",
+    "BackendUrl": "https://source-upload-d959a1--handoff-board.backend.amplify.app",
+    "BackendUrlSource": "DEPLOYMENT",
+    "PublishableKeyId": "k-6e21ebbd103c6c6995a505444f22be70",
+    "PublishableKey": "eyJ0eXAiO...[REDACTED]"
+}
+[exit 0]
+
+$ aws amplifygen3 migration list --env preview --region us-east-2
+Migrations for environment 'preview' of app 'handoff-board': 1 applied, 0 pending
+  Latest migration run: SUCCEEDED (deployment p2483nqm8n)
+
+  MIGRATION                      STATUS   APPLIED AT            DEPLOYMENT
+  20261223025251_initial_schema  applied  2026-12-22 22:35 EST  p2483nqm8n
+[exit 0]
+
+$ aws amplifygen3 deployment list --env production --region us-east-2
+No deployments in environment 'production' of app 'handoff-board'.
+Deploy with 'aws amplifygen3 deploy'.
+[exit 0]
+
+Backend checks (apikey header = publishable key, value not shown):
+$ curl -H 'apikey: <publishable key>' https://source-upload-d959a1--handoff-board.backend.amplify.app/health
+{"configFingerprint":"v1:7a8f3ef9fb130ae6b0ebc9de18466e439ef610bd81648e45cbc20b687ca8422b","status":"ok"}
+HTTP 200
+
+anon reads (Prefer: count=exact, Content-Range total):
+  GET /rest/clusters -> 1 rows
+  GET /rest/nodes -> 48 rows
+  GET /rest/telemetry_events -> 25 rows
+  GET /rest/incidents -> 3 rows
+  GET /rest/handoff_shifts -> 5 rows
+  GET /rest/diagnostic_uploads -> 2 rows
+
+anon write attempts (expect refusal):
+  POST /rest/incidents:
+{"code": "42501", "details": null, "message": "permission denied for table incidents"}
+HTTP 401
+  DELETE /rest/incidents?id=eq.inc-xid79-rack-b:
+{"code": "42501", "details": null, "message": "permission denied for table incidents"}
+HTTP 401
+  PATCH /rest/handoff_shifts?id=eq.shift-2026-12-22-evening:
+{"code": "42501", "details": null, "message": "permission denied for table handoff_shifts"}
+HTTP 401
+  DELETE /rest/nodes?id=eq.gpu-01:
+{"code": "42501", "details": null, "message": "permission denied for table nodes"}
+HTTP 401
+  GET /rest/nodes without apikey:
+  HTTP 401
+counts after write attempts:
+  nodes: 48
+  incidents: 3
+  handoff_shifts: 5
+  diagnostic_uploads: 2
+
+Deployed bundle check:
+  deployed JS inlines AMPLIFY_BACKEND_URL = https://source-upload-d959a1--handoff-board.backend.amplify.app (Vite define)
+  deployed JS inlines the deployed publishable key (compared equal; value not shown)
+
+Headless Chrome (Playwright + /usr/bin/google-chrome) on https://preview-wz43--handoff-board.amplify.app:
+frontend HTTP status: 200
+status badge: ['● Live data']
+node tiles: 48
+incident queue heading: Incident queue · 5 active
+incident titles shown: 5
+   - InfiniBand leaf switch flap on ib-leaf-02
+   - XID 63 ECC page retirement / row remapping on gpu-19
+   - Thermal anomaly on gpu-23
+   - Power anomaly on rack-D (gpu-27, gpu-28)
+   - XID 79 GPU has fallen off the bus on gpu-11, gpu-12 (rack-B)
+backend requests from browser:
+   GET /rest/diagnostic_uploads -> 200
+   GET /rest/nodes -> 200
+   GET /rest/incidents -> 200
+   GET /rest/telemetry_events -> 200
+   GET /rest/clusters -> 200
+   GET /rest/handoff_shifts -> 200
+console errors: 0
+page errors: 0
+failed/4xx+ requests: 0
+screenshot: docs/live-preview.png
